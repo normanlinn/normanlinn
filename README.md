@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://normanlinn.github.io/"><strong>✦ See my portfolio ↗</strong></a> &nbsp;·&nbsp; <a href="https://normanlinn.github.io/terminal.html"><strong>Take the 3D airport tour ↗</strong></a>
+  <a href="https://normanlinn.github.io/"><strong>✦ See my portfolio ↗</strong></a> &nbsp;·&nbsp; <a href="https://normanlinn.github.io/terminal/"><strong>Take the 3D airport tour ↗</strong></a>
 </p>
 
 ---
